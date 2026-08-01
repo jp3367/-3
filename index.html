@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><3</title>
+
+    <!-- Open Graph (reemplaza la URL con tu dominio real) -->
+    <meta property="og:title" content="Sarah - Una carta de amor" />
+    <meta property="og:description" content="Todo lo que siento, en cada palabra. Nuestra historia en una pagina." />
+    <meta property="og:image" content="https://TU-DOMINIO.com/images/IMG_6354.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_LA" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sarah - Una carta de amor" />
+    <meta name="twitter:description" content="Todo lo que siento, en cada palabra. Nuestra historia en una pagina." />
+    <meta name="twitter:image" content="https://TU-DOMINIO.com/images/IMG_6354.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Pantalla de inicio -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="cat-container" data-cat-count="3"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Una carta para ti</p>
+            <h1 class="hero-title">Sarah</h1>
+            <div class="hero-line"></div>
+            <p class="hero-tagline">Todo lo que siento, en cada palabra</p>
+            <button class="scroll-cta" id="scrollCta" aria-label="Descubrir">
+                <span>Descubrir</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </button>
+        </div>
+        <div class="floating-petals" id="petals"></div>
+    </section>
+
+    <!-- Seccion: Nuestra primera foto -->
+    <section class="section section-first-photo" id="firstPhoto">
+        <div class="section-inner">
+            <div class="photo-reveal">
+                <div class="photo-frame">
+                    <img src="/images/IMG_6354.jpg" alt="Nuestra primera foto juntos" class="main-photo">
+                </div>
+                <div class="photo-caption">
+                    <span class="caption-label">Donde todo comenzo </span>
+                    <span class="caption-date">2/06/2026</span>
+                </div>
+            </div>
+            <div class="text-block fade-up">
+                <p class="letter-text large">
+                    Todo tiene un inicio. Este fue el nuestro.
+                </p>
+                <p class="letter-text">
+                    No sabia en ese momento que una simple foto se convertiria en el recuerdo mas valioso que guarda mi corazon. Que esa imagen seria la primera pagina de una historia que quiero que nunca termine.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: Lo que siento -->
+    <section class="section section-feelings" id="feelings">
+        <div class="section-inner">
+            <div class="text-block fade-up">
+                <h2 class="section-title">Lo que siento</h2>
+                <div class="title-ornament"></div>
+            </div>
+            <div class="feelings-grid">
+                <div class="feeling-card fade-up" data-delay="0">
+                    <div class="feeling-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <path d="M24 42s-16-10.67-16-24A10 10 0 0124 10.34 10 10 0 0140 18c0 13.33-16 24-16 24z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feeling-title">Contigo aprendi</h3>
+                    <p class="feeling-text">A querer sin condiciones, a reir sin motivo, a ser yo mismo sin miedo.</p>
+                </div>
+                <div class="feeling-card fade-up" data-delay="1">
+                    <div class="feeling-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <circle cx="24" cy="24" r="18"/>
+                            <path d="M24 12v12l8 8"/>
+                        </svg>
+                    </div>
+                    <h3 class="feeling-title">El tiempo para</h3>
+                    <p class="feeling-text">Se detiene cuando te miro. Cada segundo a tu lado es una eternidad que no quiero soltar.</p>
+                </div>
+                <div class="feeling-card fade-up" data-delay="2">
+                    <div class="feeling-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <path d="M12 36l12-24 12 24"/>
+                            <path d="M16 28h16"/>
+                            <circle cx="24" cy="14" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="feeling-title">Eres mi hogar</h3>
+                    <p class="feeling-text">No importa a donde vayamos, si estoy contigo, ya estoy en el lugar correcto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: Razones por las que te quiero -->
+    <section class="section section-reasons" id="reasons">
+        <div class="section-inner">
+            <div class="text-block fade-up">
+                <h2 class="section-title">Razones por las que te quiero</h2>
+                <div class="title-ornament"></div>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card fade-up" data-delay="0">
+                    <span class="reason-num">01</span>
+                    <p class="reason-text">Por tu sonrisa que enciende mis dias</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="1">
+                    <span class="reason-num">02</span>
+                    <p class="reason-text">Por la forma en que me miras</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="2">
+                    <span class="reason-num">03</span>
+                    <p class="reason-text">Por tu risa que lo contagia todo</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="3">
+                    <span class="reason-num">04</span>
+                    <p class="reason-text">Por como haces que todo sea mejor</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="0">
+                    <span class="reason-num">05</span>
+                    <p class="reason-text">Por tu paciencia infinita conmigo</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="1">
+                    <span class="reason-num">06</span>
+                    <p class="reason-text">Por tu forma de ser tan genuina</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="2">
+                    <span class="reason-num">07</span>
+                    <p class="reason-text">Por como cuidas de mi sin que te lo pida</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="3">
+                    <span class="reason-num">08</span>
+                    <p class="reason-text">Por tus abrazos que lo curan todo</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="0">
+                    <span class="reason-num">09</span>
+                    <p class="reason-text">Por tu voz que me lleva a casa</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="1">
+                    <span class="reason-num">10</span>
+                    <p class="reason-text">Por tu forma de amar sin medida</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="2">
+                    <span class="reason-num">11</span>
+                    <p class="reason-text">Por ser autentica en un mundo de copias</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="3">
+                    <span class="reason-num">12</span>
+                    <p class="reason-text">Por como me haces sentir cuando estoy a tu lado</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="0">
+                    <span class="reason-num">13</span>
+                    <p class="reason-text">Por tu ternura que me desarma</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="1">
+                    <span class="reason-num">14</span>
+                    <p class="reason-text">Por tu fortaleza que me inspira</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="2">
+                    <span class="reason-num">15</span>
+                    <p class="reason-text">Por entenderme sin necesidad de palabras</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="3">
+                    <span class="reason-num">16</span>
+                    <p class="reason-text">Por cada aventura que compartimos</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="0">
+                    <span class="reason-num">17</span>
+                    <p class="reason-text">Por tu corazon tan enorme y generoso</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="1">
+                    <span class="reason-num">18</span>
+                    <p class="reason-text">Por hacer que lo simple sea extraordinario</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="2">
+                    <span class="reason-num">19</span>
+                    <p class="reason-text">Por tus ojitos cuando el sueño te vence</p>
+                </div>
+                <div class="reason-card fade-up" data-delay="3">
+                    <span class="reason-num">20</span>
+                    <p class="reason-text">Por ser simplemente tu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: Nuestro galeria -->
+    <section class="section section-gallery" id="gallery">
+        <div class="section-inner">
+            <div class="text-block fade-up">
+                <h2 class="section-title">Nuestros momentos</h2>
+                <div class="title-ornament"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large fade-up" data-delay="0">
+                    <img src="/images/07941f2b-d792-4335-9cf5-c852603f364d.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Recuerdos</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-delay="1">
+                    <img src="/images/2c14c955-507b-48c5-9bf5-ca55ff15f7a0.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Momentos</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-delay="2">
+                    <img src="/images/5d5ec3f9-1c6a-4feb-ab8e-41270d8d0b20.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Risas</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-delay="2">
+                    <img src="/images/IMG_6702.jpg" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sonrisas</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-delay="3">
+                    <img src="/images/651055d8-882b-4e54-a606-faa5bdce7949.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Aventuras</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide fade-up" data-delay="4">
+                    <img src="/images/d07dd45b-a514-4149-9399-245ffc451f8b.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Para siempre</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-delay="5">
+                    <img src="/images/f70b77a6-f283-4668-8384-e76e2bf50ee3.JPG" alt="Momento juntos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Amor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: Nuestras canciones -->
+    <section class="section section-songs" id="songs">
+        <div class="section-inner">
+            <div class="text-block fade-up">
+                <h2 class="section-title">Nuestras canciones</h2>
+                <div class="title-ornament"></div>
+                <p class="section-subtitle">Las canciones que cuentan nuestra historia</p>
+            </div>
+            <div class="songs-list">
+                <div class="song-card fade-up" data-delay="0">
+                    <div class="song-info">
+                        <span class="song-number">01</span>
+                        <div class="song-details">
+                            <h3 class="song-name">SWEET / I THOUGHT YOU WANTED TO DANCE</h3>
+                            <p class="song-artist">Tyler, the Creator</p>
+                        </div>
+                    </div>
+                    <div class="song-player">
+                        <iframe src="https://www.youtube.com/embed/oCEaYar1RgU" title="SWEET / I THOUGHT YOU WANTED TO DANCE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="song-card fade-up" data-delay="1">
+                    <div class="song-info">
+                        <span class="song-number">02</span>
+                        <div class="song-details">
+                            <h3 class="song-name">Love Is Only a Feeling</h3>
+                            <p class="song-artist">Joey Bada$$</p>
+                        </div>
+                    </div>
+                    <div class="song-player">
+                        <iframe src="https://www.youtube.com/embed/mHM8Qa6zsVg" title="Love Is Only a Feeling" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="song-card fade-up" data-delay="2">
+                    <div class="song-info">
+                        <span class="song-number">03</span>
+                        <div class="song-details">
+                            <h3 class="song-name">FAMJAM4000</h3>
+                            <p class="song-artist">Jordan Ward</p>
+                        </div>
+                    </div>
+                    <div class="song-player">
+                        <iframe src="https://www.youtube.com/embed/ldM_eWaNoWk" title="FAMJAM4000" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="song-card fade-up" data-delay="3">
+                    <div class="song-info">
+                        <span class="song-number">04</span>
+                        <div class="song-details">
+                            <h3 class="song-name">Tus Ojos</h3>
+                            <p class="song-artist">Hector Lavoe</p>
+                        </div>
+                    </div>
+                    <div class="song-player">
+                        <iframe src="https://www.youtube.com/embed/liKXj8CY3nE" title="Tus Ojos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="song-card fade-up" data-delay="4">
+                    <div class="song-info">
+                        <span class="song-number">05</span>
+                        <div class="song-details">
+                            <h3 class="song-name">Congratulations</h3>
+                            <p class="song-artist">Mac Miller ft. Bilal</p>
+                        </div>
+                    </div>
+                    <div class="song-player">
+                        <iframe src="https://www.youtube.com/embed/JoFkQ7iAQcw" title="Congratulations" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: La carta -->
+    <section class="section section-letter" id="letter">
+        <div class="section-inner">
+            <div class="letter-paper fade-up">
+                <div class="cat-container" data-cat-count="2" data-edge="tight"></div>
+                <div class="candle-container" data-candle-count="2"></div>
+                <div class="letter-header">
+                    <span class="letter-to">Querida Sarah,</span>
+                </div>
+                <div class="letter-body">
+                    <p>
+                        No tengo las palabras perfectas para decirte todo lo que significas para mi. Pero quiero intentarlo, porque te lo mereces.
+                    </p>
+                    <p>
+                        Desde que llegaste a mi vida, todo tiene mas sentido. Tus ojos son mi lugar favorito, tu risa es mi cancion favorita, y tu amor es el regalo mas grande que la vida me ha dado.
+                    </p>
+                    <p>
+                        No prometo ser perfecto, pero prometo ser siempre tuyo. Prometo cuidarte, quererte, y hacer que cada dia a mi lado sea uno que valga la pena vivir.
+                    </p>
+                    <p>
+                        Gracias por existir. Gracias por elegirme. Gracias por ser mi todo.
+                    </p>
+                </div>
+                <div class="letter-footer">
+                    <p class="letter-signature">Con todo mi amor,</p>
+                    <p class="letter-name">Juanpi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seccion: Cierre -->
+    <section class="section section-closing" id="closing">
+        <div class="cat-container" data-cat-count="2"></div>
+        <div class="candle-container" data-candle-count="3"></div>
+        <div class="section-inner">
+            <div class="closing-content fade-up">
+                <p class="closing-text">Esto es solo el comienzo</p>
+                <h2 class="closing-title">De nuestra historia</h2>
+                <div class="closing-ornament">
+                    <svg viewBox="0 0 100 20" fill="none" stroke="currentColor" stroke-width="0.8">
+                        <path d="M10 10 Q25 2 40 10 Q55 18 70 10 Q85 2 95 10"/>
+                    </svg>
+                </div>
+                <p class="closing-subtitle">Para siempre, Sarah</p>
+            </div>
+            <div class="counter-wrapper fade-up">
+                <div class="counter" id="counter">
+                    <span class="counter-label">Llevamos</span>
+                    <span class="counter-value" id="counterValue">0 dias, 0 horas</span>
+                    <span class="counter-label">juntos</span>
+                </div>
+                <p class="counter-date">Desde el 08 de Junio de 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de progreso -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navegacion flotante -->
+    <nav class="floating-nav" id="floatingNav">
+        <a href="#hero" class="nav-dot active" data-section="hero" aria-label="Inicio"></a>
+        <a href="#firstPhoto" class="nav-dot" data-section="firstPhoto" aria-label="Primera foto"></a>
+        <a href="#feelings" class="nav-dot" data-section="feelings" aria-label="Lo que siento"></a>
+        <a href="#reasons" class="nav-dot" data-section="reasons" aria-label="Razones"></a>
+        <a href="#gallery" class="nav-dot" data-section="gallery" aria-label="Galeria"></a>
+        <a href="#songs" class="nav-dot" data-section="songs" aria-label="Canciones"></a>
+        <a href="#letter" class="nav-dot" data-section="letter" aria-label="La carta"></a>
+        <a href="#closing" class="nav-dot" data-section="closing" aria-label="Cierre"></a>
+    </nav>
+
+    <!-- Toggle modo oscuro -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Modo nocturno">&#9790;</button>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

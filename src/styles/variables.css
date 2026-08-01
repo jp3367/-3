@@ -1,0 +1,25 @@
+/* ============================================
+   PALETA DE COLORES & VARIABLES
+   ============================================ */
+:root {
+    --rosa-pastel: #F4B5C1;
+    --rosa-light: #FBD5DC;
+    --rosa-dark: #E8929F;
+    --rosa-muted: #D4A0A8;
+
+    --blanco-pastel: #FFF8F5;
+    --blanco-warm: #FFF0EB;
+    --blanco-puro: #FFFAF8;
+
+    --marron-pastel: #C9A88C;
+    --marron-light: #DFC4B0;
+    --marron-dark: #A88B72;
+
+    --text-primary: #5C4A4A;
+    --text-secondary: #8B7070;
+    --text-light: #A89090;
+
+    --shadow-soft: 0 4px 30px rgba(244, 181, 193, 0.15);
+    --shadow-medium: 0 8px 40px rgba(244, 181, 193, 0.2);
+    --shadow-card: 0 10px 50px rgba(92, 74, 74, 0.08);
+}

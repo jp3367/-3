@@ -1,0 +1,287 @@
+[data-theme="dark"] {
+    --rosa-pastel: #d48a9a;
+    --rosa-light: #b86a7a;
+    --rosa-dark: #e8929f;
+    --rosa-muted: #a06070;
+
+    --blanco-pastel: #1a1412;
+    --blanco-warm: #241d1a;
+    --blanco-puro: #2a1f1a;
+
+    --marron-pastel: #d4a574;
+    --marron-light: #b8906a;
+    --marron-dark: #8a6a4a;
+
+    --text-primary: #f5e6d3;
+    --text-secondary: #d4bfae;
+    --text-light: #b8a08e;
+
+    --shadow-soft: 0 4px 30px rgba(0, 0, 0, 0.3);
+    --shadow-medium: 0 8px 40px rgba(0, 0, 0, 0.4);
+    --shadow-card: 0 10px 50px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] body {
+    background-color: var(--blanco-pastel);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--blanco-pastel);
+}
+
+[data-theme="dark"] .hero {
+    background: linear-gradient(
+        160deg,
+        #1a1412 0%,
+        #2a1f1a 40%,
+        #1f1815 70%,
+        #2a1f1a 100%
+    );
+}
+
+[data-theme="dark"] .hero-overlay {
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(212, 138, 154, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(212, 165, 116, 0.1) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 80%, rgba(42, 31, 26, 0.5) 0%, transparent 60%);
+}
+
+[data-theme="dark"] .section-feelings {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 30%, #241d1a 70%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-first-photo {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 50%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-reasons {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 30%, #241d1a 70%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-gallery {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 50%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-songs {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 30%, #241d1a 70%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-letter {
+    background: linear-gradient(180deg, #1a1412 0%, #241d1a 50%, #1a1412 100%);
+}
+
+[data-theme="dark"] .section-closing {
+    background: linear-gradient(
+        160deg,
+        #1a1412 0%,
+        #2a1f1a 30%,
+        #1f1815 60%,
+        #2a1f1a 100%
+    );
+}
+
+[data-theme="dark"] .feeling-card,
+[data-theme="dark"] .song-card,
+[data-theme="dark"] .reason-card {
+    background: #2a1f1a;
+    border-color: rgba(212, 138, 154, 0.1);
+}
+
+[data-theme="dark"] .letter-paper {
+    background: #2a1f1a;
+    border-color: rgba(212, 138, 154, 0.08);
+}
+
+[data-theme="dark"] .photo-frame {
+    background: #2a1f1a;
+}
+
+[data-theme="dark"] .gallery-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.6) 0%,
+        transparent 50%
+    );
+}
+
+[data-theme="dark"] .gallery-item img {
+    filter: saturate(0.7) brightness(0.85);
+}
+
+[data-theme="dark"] .gallery-item:hover img {
+    filter: saturate(0.9) brightness(0.95);
+}
+
+[data-theme="dark"] .counter-wrapper {
+    border-top-color: rgba(212, 165, 116, 0.2);
+}
+
+[data-theme="dark"] .float-cat {
+    color: var(--marron-pastel);
+    filter: drop-shadow(0 1px 4px rgba(212, 165, 116, 0.2));
+}
+
+[data-theme="dark"] .closing-particles .c-particle {
+    box-shadow: 0 0 8px currentColor;
+}
+
+[data-theme="dark"] .nav-dot {
+    background: rgba(212, 138, 154, 0.2);
+    border-color: rgba(212, 138, 154, 0.3);
+}
+
+[data-theme="dark"] .nav-dot.active {
+    background: var(--rosa-dark);
+    border-color: var(--rosa-dark);
+    box-shadow: 0 0 12px rgba(212, 138, 154, 0.5);
+}
+
+[data-theme="dark"] .progress-bar {
+    background: linear-gradient(90deg, var(--rosa-pastel), var(--marron-pastel), var(--rosa-pastel));
+}
+
+[data-theme="dark"] .scroll-cta {
+    border-color: rgba(212, 138, 154, 0.4);
+    color: var(--text-secondary);
+}
+
+[data-theme="dark"] .scroll-cta:hover {
+    background: var(--rosa-pastel);
+    border-color: var(--rosa-pastel);
+    color: #1a1412;
+}
+
+/* ============================================
+   ESTRELLAS
+   ============================================ */
+.star {
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+    animation: twinkle ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    0% { opacity: 0.1; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1.2); }
+}
+
+[data-theme="dark"] .star {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+[data-theme="dark"] .star.visible {
+    opacity: 1;
+}
+
+/* ============================================
+   VELAS
+   ============================================ */
+.candle {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+[data-theme="dark"] .candle {
+    opacity: 0.85;
+}
+
+.candle-body {
+    width: 6px;
+    height: 16px;
+    background: linear-gradient(to top, #d4a574, #f5e6d3);
+    border-radius: 1px;
+    margin: 0 auto;
+}
+
+.candle-flame {
+    width: 8px;
+    height: 12px;
+    margin: 0 auto -2px;
+    position: relative;
+}
+
+.candle-flame::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 10px;
+    background: radial-gradient(ellipse at center, #ffd4a0 0%, #f4a460 60%, transparent 100%);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: flicker 0.3s ease-in-out infinite alternate;
+}
+
+.candle-flame::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(ellipse at center, rgba(255, 212, 160, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: glowPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes flicker {
+    0% { transform: translateX(-50%) scaleY(1) scaleX(1); }
+    50% { transform: translateX(-50%) scaleY(1.1) scaleX(0.9); }
+    100% { transform: translateX(-50%) scaleY(0.95) scaleX(1.05); }
+}
+
+@keyframes glowPulse {
+    0% { opacity: 0.6; transform: translateX(-50%) scale(1); }
+    100% { opacity: 1; transform: translateX(-50%) scale(1.2); }
+}
+
+/* ============================================
+   TOGGLE BUTTON
+   ============================================ */
+.theme-toggle {
+    position: fixed;
+    bottom: 2rem;
+    left: 2rem;
+    z-index: 100;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--rosa-pastel);
+    background: var(--blanco-puro);
+    color: var(--text-secondary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow-soft);
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    background: var(--rosa-pastel);
+    color: white;
+    box-shadow: var(--shadow-medium);
+}
+
+[data-theme="dark"] .theme-toggle {
+    background: #2a1f1a;
+    border-color: var(--marron-pastel);
+    color: var(--marron-pastel);
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+    background: var(--marron-pastel);
+    color: #1a1412;
+}

@@ -1,0 +1,69 @@
+/* ============================================
+   RESPONSIVE - TABLET (768px)
+   ============================================ */
+@media (max-width: 768px) {
+    .floating-nav {
+        right: 1rem;
+        gap: 0.8rem;
+    }
+
+    .nav-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .section {
+        padding: 4rem 1.5rem;
+    }
+
+    .feelings-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .gallery-item-large {
+        grid-row: span 1;
+        aspect-ratio: 1;
+    }
+
+    .gallery-item-wide {
+        grid-column: span 2;
+    }
+
+    .letter-paper {
+        padding: 2.5rem 2rem;
+    }
+
+    .main-photo {
+        max-width: 320px;
+    }
+}
+
+/* ============================================
+   RESPONSIVE - MOVIL (480px)
+   ============================================ */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item-large,
+    .gallery-item-wide {
+        grid-column: span 1;
+        grid-row: span 1;
+        aspect-ratio: 1;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .floating-nav {
+        display: none;
+    }
+}
